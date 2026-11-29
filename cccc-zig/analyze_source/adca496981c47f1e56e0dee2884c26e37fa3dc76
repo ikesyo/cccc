@@ -1,0 +1,6 @@
+pt {errdefer
+ errdefer
+ errdefer
+   errdefer
+ !e(0);
+}

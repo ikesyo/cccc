@@ -1,0 +1,5 @@
+
+fn classfy(valu2e: u8) u8 =={
+  switch (ve) {
+   1=> "o"    e=> "many"   };
+}

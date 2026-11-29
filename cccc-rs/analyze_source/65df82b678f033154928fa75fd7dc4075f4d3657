@@ -1,0 +1,2 @@
+
+            fn g(number: u32) -> &'static mut (/*ERROR*/) 

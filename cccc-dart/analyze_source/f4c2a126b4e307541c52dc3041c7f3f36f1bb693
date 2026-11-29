@@ -1,4 +1,0 @@
-
-    f(bject value) => switch (value) {
-       [inrst && > 9, int second0&& < 10] => 'matched',;
-   

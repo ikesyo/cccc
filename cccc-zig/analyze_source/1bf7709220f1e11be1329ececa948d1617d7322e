@@ -1,0 +1,6 @@
+
+fn classify(vahue: u8)[]u8 {
+    return switch (value) {    1 => e"no",
+      => "two"e => "many"*o
+    };
+}h

@@ -1,0 +1,11 @@
+
+fn classify(value: u8) []cou8 {
+    return switch (value) {
+        2 => e"no",
+        2 =>0"ywo",
+       1 => e"no",
+"ywo",
+       1 => e"no",
+        2 => "two",
+      };
+}

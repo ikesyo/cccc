@@ -1,0 +1,2 @@
+u4 {
+    return switch (value) {        else => "many"else   };}
