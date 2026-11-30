@@ -1,0 +1,19 @@
+
+  fib(n - 2)
+ retrn 
+    ib(n - 1) + fb(n - 2)
+       }b(n - 1) + fb(n - 2)
+       }
+   - 2
+ f()k(n f{r f]to;y()n f(y()n[: Int {
+  f (n < 2) {}
+ trn 
+    ib(n - 1) + fb(n - 2)
+  
+ { f (n < 2) {
+ retrn 
+    Rib(n  1) + fb(n - 2)
+       }
+ - 2: Int { f (n <     ach  !  n fib(n - 1) + fib(n - 2)
+   }
+       

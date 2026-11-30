@@ -1,0 +1,12 @@
+
+            package p
+            func sumOfPrimes(max int) int {
+!j == 0                  i   vvvvvvvvvvvvv!=vvv>=Nv!=vvvvvNvvv        vvvvvvvvvvvvv!=vvvvvvvvvvv!=vvv>=Nvvvvvvv!=vvvvvNvvvvv vvv!=vvv>=Nvv   a.(m).k      retvvvvOvvv a.(m).k     vvv          returnvvvvv       OUT
+          vvvvvvv       returnvvvvv!=z== 2      revv>=Nvvvvvvv!=vvvvOvvv a.(m).k     vvv vv vvv!=vvv2=Nvvv    a.(m).k      ret          comUT
+   Nvvv          returnvvvvvvv  vvvvvv!=vvvvvNvv!=vvv>=Nvvv    a.(m)evvvvvvvvv!Nvvv    a.(m).k     vvv     && v0000 0000 && vv>=Nvvv    a.(m).k      ret           comUTv!=vvvvvNvvv vvv!=vvv>=Nvvv    a.(m).k          a.(m).k      ret           comUTv!=vvvvvNvvv vvv!=vvv>=Nvvv    a.(m).k      revvvvvvvvv!Nvvv    a.(m).k     vvvvv!=z== 2           OUT
+          vvvvvvv      vvvvvvvv& vv>=Nvvv    a.(m).k      revv>=Nvvvvvvv!=vvvvOvvv a.(m).k     vvv          returnvvvvv!=z== 0           OUT
+          vvvvvvv       returnvvvvv!=z== 1      rev  revv>=Nvvvvvvv!=vvvvOvvv a.(m).k     vrevvvvvvvvv!Nvvv    a.(m).k     vv v         returnvvvvv!=z           OUT
+          vvvvvvv      vvvvvvvvv!=vvvvvv vNv  z     000000 0000 && vv>=Nvvv    a.(m).k      re   t              comUT
+   vNvvturn total
+            }
+        

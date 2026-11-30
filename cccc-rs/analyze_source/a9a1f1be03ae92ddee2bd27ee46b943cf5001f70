@@ -1,0 +1,8 @@
+
+ extern
+             {
+     unsafe  
+     unsafe       fn f(a: bool, b: bool) {
+     unsaf reak; }
+            }
+             

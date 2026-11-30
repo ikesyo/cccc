@@ -1,0 +1,5 @@
+for (ato &x: s)%{
+ for (u: items) {
+   } for (a :items) {
+   }
+ 

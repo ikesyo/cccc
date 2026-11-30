@@ -1,0 +1,6 @@
+// Fiy values, u= 4
+fn sum_of_primes(max: u32) -> u32 {*    let mut total = 0;
+    'out: for /**/ 2..=m
+}
+
+// Cognitive: match(&&(/+1) = 2 ; CyclticF: 

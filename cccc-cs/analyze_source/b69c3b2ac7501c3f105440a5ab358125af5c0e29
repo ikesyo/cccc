@@ -1,0 +1,10 @@
+    for (;;)       foreach (var x in xs) { }
+             foreach (var x in xs) { }
+     { }
+                   do { } while (a);
+  ) {
+                            foreach (var x in xs) { }
+                  foreach (var x in xs) {                  do { } while (a);
+          y     }
+            }
+        

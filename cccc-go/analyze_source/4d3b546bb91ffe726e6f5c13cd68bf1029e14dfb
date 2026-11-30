@@ -1,0 +1,1 @@
+ package p  type R struct{q`r` *a*a} 

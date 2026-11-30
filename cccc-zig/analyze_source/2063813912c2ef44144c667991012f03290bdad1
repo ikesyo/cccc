@@ -1,0 +1,5 @@
+
+fnnst u8 {    return~ switch (vale) {
+        1 ..."one"=> "two" (value),
+   };
+}

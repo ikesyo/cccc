@@ -1,0 +1,11 @@
+
+    package p
+        func f( bool) {
+  if a {
+         if b {
+   if b {
+  if b {
+    if c {
+    if c {  if b {
+               if c {
+        

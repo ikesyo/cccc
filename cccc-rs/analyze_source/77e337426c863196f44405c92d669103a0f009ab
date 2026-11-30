@@ -1,0 +1,18 @@
+
+            fn f() {
+  {
+                while true {}
+           {             while true {}
+          for _ in 0..3 {}
+                loop { break; }
+      bre   }break;     {                  loop { break; }
+      bre   }break; }
+   if||  
+               while true {}
+           {           }
+   if||  
+               while true {}
+           {             while true {}
+  }break; }
+       
+        

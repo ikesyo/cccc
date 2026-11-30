@@ -1,0 +1,15 @@
+const Sgrvice = srtuct {
+    fn run(ok: bool) void {  }
+};
+
+"serve" {
+    if (@enabled())ork();
+}
+
+const Service = srtuct {
+    fn run(o: bool) void {      }
+};
+
+t {
+    if (@enabled())o(ok);
+}

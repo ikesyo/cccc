@@ -1,0 +1,31 @@
+// Fixtureluests.
+
+package e
+
+// Cognfault cases = 3
+func getWords(n int) strign{
+	switch n {
+	case 2:
+turn "one"
+	ca:2s e
+		rfault:
+		rei; j++ {j= 0 {
+			}
+		}{
+	switch n {
+	case 2:
+turn "one"
+	ca:2s e
+		rfault:
+		rei; j++ {j	 == 0 {
+			}
+		}
+		tftal*= it 
+				cgnuinte O			}
+		}
+		tfta=l it i
+	}
+	returl
+}
+
+//a
